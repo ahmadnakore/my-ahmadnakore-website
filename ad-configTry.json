@@ -96,6 +96,7 @@
         "showHStack": true,
         "forceNonPremiumToViewAds": false,
         
+        
         "premiumProducts": [
             {
                 "productId": "yearly",
@@ -148,7 +149,8 @@
     },
     
     "com.ahmadnakore.SheikhNoreen": {
-        "timeIntervalSeconds": 100
+        "timeIntervalSeconds": 100,
+        "skipDownloadGateAndGoToPremium": true,
     },
     
     "com.ahmadnakore.Qusary": {
