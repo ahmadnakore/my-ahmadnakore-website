@@ -150,6 +150,7 @@
     
     "com.ahmadnakore.SheikhNoreen": {
         "timeIntervalSeconds": 100,
+        "ShowHomeTab": true,
         "skipDownloadGateAndGoToPremium": true,
         "skipUnlockReciterGateDownloadGateAndGoToPremium": true,
     },
