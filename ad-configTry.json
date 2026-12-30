@@ -196,6 +196,57 @@
         "interstitialLoadCount": 1,
         "rewardedLoadCount": 1,
         "appOpenLoadCount": 1,
-        "rewardedInterLoadCount": 1
+        "rewardedInterLoadCount": 1,
+        
+        
+        "premiumProducts": [
+            {
+                "productId": "yearly",
+                "visible": false,
+                "highlight": false,
+                "bestValue": false,
+                "badge": "MOST POPULAR",
+                "displayOrder": 5,
+                "showFreeTrial": false
+            },
+            {
+                "productId": "yearly2",
+                "visible": true,
+                "highlight": false,
+                "bestValue": false,
+                "badge": "",
+                "displayOrder": 1,
+                "showFreeTrial": false
+            },
+            
+            {
+                "productId": "monthly2",
+                "visible": true,
+                "highlight": true,
+                "bestValue": true,
+                "badge": "BEST VALUE",
+                "displayOrder": 2,
+                "showFreeTrial": true
+            },
+            
+            {
+                "productId": "weekly2",
+                "visible": true,
+                "highlight": false,
+                "bestValue": false,
+                "displayOrder": 4,
+                "showFreeTrial": false
+            },
+            
+            {
+                "productId": "lifetime2",
+                "visible": true,
+                "highlight": false,
+                "bestValue": false,
+                "badge": "LIMITED OFFER",
+                "displayOrder": 3,
+                "showCountdown": true
+            }
+        ]
     }
 }
