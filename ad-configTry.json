@@ -108,7 +108,7 @@
                 "showFreeTrial": false
             },
             {
-                "productId": "yearly2",
+                "productId": "yearly",
                 "visible": true,
                 "highlight": false,
                 "bestValue": false,
@@ -193,11 +193,6 @@
         "showHStack": true,
         "forceNonPremiumToViewAds": false,
         
-        "interstitialLoadCount": 1,
-        "rewardedLoadCount": 1,
-        "appOpenLoadCount": 1,
-        "rewardedInterLoadCount": 1,
-        
         
         "premiumProducts": [
             {
@@ -210,12 +205,12 @@
                 "showFreeTrial": false
             },
             {
-                "productId": "yearly2",
+                "productId": "yearly",
                 "visible": true,
                 "highlight": false,
                 "bestValue": false,
                 "badge": "",
-                "displayOrder": 1,
+                "displayOrder": 2,
                 "showFreeTrial": false
             },
             
@@ -224,8 +219,8 @@
                 "visible": true,
                 "highlight": true,
                 "bestValue": true,
-                "badge": "BEST VALUE",
-                "displayOrder": 2,
+                "badge": "BEST",
+                "displayOrder": 1,
                 "showFreeTrial": true
             },
             
